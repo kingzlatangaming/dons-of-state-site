@@ -15,3 +15,36 @@ th,td{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-
 .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:20px 0}
 .lang{float:right;font-size:15px}
 footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding:20px max(5vw,16px);text-align:center}
+
+/* Home page */
+.home main{max-width:1040px}
+.home h1{font-size:clamp(38px,7vw,72px);line-height:1.02;margin:0 0 20px;text-wrap:balance}
+.home h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 14px}
+.home section{margin-bottom:72px}
+.lead{font-size:20px;max-width:34em}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;padding-top:32px}
+.btn{display:inline-block;background:var(--gold);color:#17130a;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:6px}
+.btn:hover{background:#f4d678}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ballot{background:#efe6d2;color:#231c17;padding:26px 26px 14px;transform:rotate(2.5deg);box-shadow:0 18px 40px #0009;font-family:"Noto Serif Display",Georgia,serif}
+.ballot p,.ballot li{color:inherit}
+.ballot-head{font-size:27px;font-weight:700;margin:0;border-bottom:3px double #231c17;padding-bottom:8px}
+.ballot-note{font-size:15px;margin:8px 0}
+.ballot ul{list-style:none;margin:0;padding:0}
+.ballot li{display:flex;align-items:center;gap:14px;font-size:20px;padding:13px 0;border-top:1px solid #231c1755}
+.ballot span{flex:none;width:26px;height:26px;border:2px solid #231c17;position:relative}
+.picked span::before,.picked span::after{content:"";position:absolute;left:-5px;top:9px;width:33px;height:4px;background:#a3241b;transform:rotate(47deg)}
+.picked span::after{transform:rotate(-43deg)}
+.how dl{margin:0}
+.how dl div{display:grid;grid-template-columns:1fr 2fr;gap:24px;border-top:1px solid var(--line);padding:18px 0}
+.how dt{color:var(--gold);font:600 22px/1.3 "Noto Serif Display",Georgia,serif}
+.how dd{margin:0;max-width:36em}
+.promise p{max-width:38em}
+.home .box{padding:32px}
+@media(max-width:720px){
+.hero{grid-template-columns:1fr;gap:36px;padding-top:8px}
+.ballot{max-width:320px}
+.how dl div{grid-template-columns:1fr;gap:4px}
+.home section{margin-bottom:52px}
+.home .box{padding:24px 20px}
+}
